@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><body><h2>New Booking</h2>
+<form method="post">
+Program: <input name="program_name"><br>
+Start: <input type="datetime-local" name="start_time"><br>
+End: <input type="datetime-local" name="end_time"><br>
+Assign to: <select name="assigned_to">
+{% for w in workers %}<option value="{{w[0]}}">{{w[0]}}</option>{% endfor %}
+</select><br><button type="submit">Create Booking</button></form>
+<a href="/">Home</a></body></html>

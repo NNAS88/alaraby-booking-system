@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html><body><h2>Workers</h2>
+<form method="post" action="/add_worker">
+Name: <input name="name"> Skills: <input name="skills">
+<button type="submit">Add Worker</button></form>
+<ul>{% for w in workers %}<li>{{w[1]}} - {{w[2]}}</li>{% endfor %}</ul>
+<a href="/">Home</a></body></html>
